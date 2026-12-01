@@ -12624,8 +12624,8 @@ window.INITIAL_PLACES = [
       "en": "Poland"
     },
     "coordinates": [
-      52.24303,
-      21.01614
+      52.242802,
+      21.01547
     ],
     "unverifiedCoordinates": false,
     "description": {
@@ -12660,7 +12660,7 @@ window.INITIAL_PLACES = [
       52.242806,
       21.015472
     ],
-    "wikidataDistKm": 0.052
+    "wikidataDistKm": 0.0
   },
   {
     "id": "warsaw-belarusian-youth-hub",
