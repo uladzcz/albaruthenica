@@ -4694,5 +4694,55 @@
       "vilnia-dom-rushchytsa"
     ],
     "wikidataId": null
+  },
+  {
+    "id": "joachim-chreptowicz",
+    "name": {
+      "by": "Іахім Літавор Храптовіч",
+      "ru": "Иоахим Литавор Хрептович",
+      "en": "Joachim Litawor Chreptowicz"
+    },
+    "dates": "1729–1812",
+    "role": {
+      "by": "Апошні канцлер вялікі літоўскі (1793–1795), паэт, публіцыст, адзін са стваральнікаў Адукацыйнай камісіі, уласнік Шчорсаў і Вішнева",
+      "ru": "Последний великий канцлер литовский (1793–1795), поэт, публицист, один из создателей Эдукационной комиссии, владелец Щорсов и Вишнева",
+      "en": "Last Grand Chancellor of Lithuania (1793–1795), poet, publicist, co-founder of the Commission of National Education, owner of Shchorsy and Vishneva"
+    },
+    "bio": {
+      "by": "Нарадзіўся 4 студзеня 1729 г. у Ясянцы на Навагрудчыне. Дзяржаўны і грамадскі дзеяч ВКЛ, паэт і перакладчык. У 1773–1793 гг. — падканцлер літоўскі, у 1793–1795 гг. — апошні канцлер вялікі літоўскі. Быў адным з ініцыятараў стварэння Адукацыйнай камісіі (першага ў Еўропе міністэрства асветы). У сваіх беларускіх маёнтках Шчорсы і Вішнева правёў прагрэсіўныя аграрныя рэформы і сабраў славутую Шчорсаўскую бібліятэку (каля 15 тысяч тамоў, часткай якой карыстаўся Адам Міцкевіч). Памёр 4 сакавіка 1812 г. у Варшаве і быў пахаваны ў крыпце кляштара капуцынаў на вуліцы Мядовай.",
+      "ru": "Родился 4 января 1729 г. в Ясенце на Новогрудчине. Государственный деятель ВКЛ, поэт и публицист. В 1773–1793 гг. — подканцлер, в 1793–1795 гг. — последний великий канцлер литовский, сооснователь Эдукационной комиссии. В своих имениях Щорсы и Вишнево провёл аграрные реформы и собрал знаменитую Щорсовскую библиотеку. Умер 4 марта 1812 г. в Варшаве, похоронен в крипте костёла капуцинов.",
+      "en": "Born January 4, 1729 in Jasieniec (Navahrudak region). Statesman of the Grand Duchy of Lithuania, poet, and Enlightenment reformer. Served as Vice-Chancellor (1773–1793) and the last Grand Chancellor of Lithuania (1793–1795), and co-founded the Commission of National Education. In his Belarusian estates of Shchorsy and Vishneva, he enacted peasant reforms and assembled a famous 15,000-volume library. Died March 4, 1812 in Warsaw and was buried in the Capuchin Church crypt on Miodowa Street."
+    },
+    "image": "",
+    "wiki": "https://be.wikipedia.org/wiki/%D0%86%D0%B0%D1%85%D1%96%D0%BC_%D0%A5%D1%80%D0%B0%D0%BF%D1%82%D0%BE%D0%B2%D1%96%D1%87",
+    "placeIds": [
+      "warsaw-capuchin-church-crypt"
+    ],
+    "wikidataId": "Q45476"
+  },
+  {
+    "id": "szymon-czechowicz",
+    "name": {
+      "by": "Шыман Чаховіч",
+      "ru": "Шимон Чехович",
+      "en": "Szymon Czechowicz"
+    },
+    "dates": "1689–1775",
+    "role": {
+      "by": "Выбітны мастак эпохі барока, аўтар алтарных абразоў для касцёлаў Вільні, Полацка, Віцебска і Мінска",
+      "ru": "Выдающийся художник эпохи барокко, автор алтарных образов для костёлов Вильны, Полоцка, Витебска и Минска",
+      "en": "Prominent Baroque painter who created altarpieces for churches in Vilnius, Polotsk, Vitebsk, and Minsk"
+    },
+    "bio": {
+      "by": "Адзін з найбуйнейшых майстроў сакральнага барочнага жывапісу ў Рэчы Паспалітай. Вучыўся ў Рыме ў Акадэміі св. Лукі, а з 1731 г. працаваў у Варшаве, Вільні, Полацку і іншых гарадах ВКЛ. Стварыў шматлікія алтарныя абразы для езуіцкіх і іншых храмаў у Вільні, Полацку, Віцебску і Мінску. Памёр 21 ліпеня 1775 г. у Варшаве; у касцёле капуцынаў на вуліцы Мядовай захавалася прысвечаная яму памятная шыльда.",
+      "ru": "Один из крупнейших мастеров барочной сакральной живописи Речи Посполитой. Учился в Риме, с 1731 г. работал в Варшаве и городах ВКЛ, создавая алтарные полотна для иезуитов Полоцка, Витебска, Минска и Вильны. Умер 21 июля 1775 г. в Варшаве; в костёле капуцинов на ул. Медовой установлена мемориальная доска в его честь.",
+      "en": "One of the foremost masters of Baroque sacral painting in the Polish-Lithuanian Commonwealth. Trained in Rome and active from 1731 in Warsaw and across the Grand Duchy of Lithuania, he painted major altarpieces for Jesuit churches in Polotsk, Vitebsk, Minsk, and Vilnius. Died July 21, 1775 in Warsaw; commemorated with a plaque at the Capuchin Church on Miodowa Street."
+    },
+    "image": "",
+    "wiki": "https://be.wikipedia.org/wiki/%D0%A8%D1%8B%D0%BC%D0%B0%D0%BD_%D0%A7%D0%B0%D1%85%D0%BE%D0%B2%D1%96%D1%87",
+    "placeIds": [
+      "warsaw-capuchin-church-crypt"
+    ],
+    "wikidataId": "Q1376689"
   }
 ]

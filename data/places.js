@@ -27363,5 +27363,57 @@ window.INITIAL_PLACES = [
     ],
     "mustSee": false,
     "wikidataId": null
+  },
+  {
+    "id": "warsaw-capuchin-church-crypt",
+    "title": {
+      "by": "Касцёл Перамянення Пана і крыпта кляштара капуцынаў у Варшаве (Miodowa, 13)",
+      "ru": "Костёл Преображения Господня и крипта монастыря капуцинов в Варшаве (Miodowa, 13)",
+      "en": "Capuchin Church of the Transfiguration & Crypt in Warsaw (Miodowa 13)"
+    },
+    "category": "church",
+    "country": {
+      "by": "Польшча",
+      "ru": "Польша",
+      "en": "Poland"
+    },
+    "city": {
+      "by": "Варшава",
+      "ru": "Варшава",
+      "en": "Warsaw"
+    },
+    "coordinates": [
+      52.246866,
+      21.009642
+    ],
+    "unverifiedCoordinates": false,
+    "description": {
+      "by": "Адрас: ul. Miodowa 13, Варшава (архітэктар Тыльман з Гамерэна, заснаваны каралём Янам III Сабескім у 1683 г.). У крыпце і катакомбах кляштара капуцынаў знаходзяцца знакавыя для беларускай і літоўскай гісторыі пахаванні і мемарыялы:\n• Іахім Літавор Храптовіч (1729–1812) — апошні канцлер вялікі літоўскі, уласнік Шчорсаў і Вішнева, адзін са стваральнікаў Адукацыйнай камісіі;\n• Марыяна з Пшаздзецкіх Тызенгаўз (1765–1843) — жонка Ігнація Тызенгаўза, маці пастаўскага графа і славутага арнітолага Канстанціна Тызенгаўза;\n• Аляксандра Заенчак (з роду дэ Пярнэ, ~1755–1845) — ураджэнка Слоніма з гугеноцкага роду, жонка генерала Юзафа Заенчка;\n• Шыман Чаховіч (1689–1775) — выбітны мастак барока, які шмат працаваў у Вільні і ствараў абразы для езуіцкіх касцёлаў у Полацку, Віцебску і Мінску (у касцёле змешчана памятная шыльда);\n• Ян III Сабескі — тут знаходзілася часовае пахаванне караля перад перанясеннем на Вавель, а ў касцёле дагэтуль захоўваецца саркафаг з ягоным сэрцам.",
+      "ru": "Адрес: ul. Miodowa 13, Варшава (архитектор Тильман ван Гамерен, основан королём Яном III Собеским в 1683 г.). В крипте монастыря капуцинов сохранились значимые для белорусско-литовской истории захоронения: последний канцлер ВКЛ, владелец Щорсов и Вишнева Иоахим Литавор Хрептович (1729–1812); Марианна из Пшездецких Тизенгауз (мать поставского орнитолога Константина Тизенгауза); уроженка Слонима Александра Зайончек; мемориальная доска художнику эпохи барокко Шимону Чеховичу (автору образов для Вильны, Полоцка, Витебска и Минска), а также урна с сердцем Яна III Собеского.",
+      "en": "Address: ul. Miodowa 13, Warsaw (designed by Tylman van Gameren, founded by King John III Sobieski in 1683). The crypt of the Capuchin Monastery preserves burials and memorials tied to Belarusian and Lithuanian history: Joachim Litawor Chreptowicz (1729–1812), the last Grand Chancellor of Lithuania and owner of Shchorsy and Vishneva; Marianna Tyzenhauz (née Przeździecka), mother of Pastavy ornithologist Konstanty Tyzenhauz; Slonim-born Aleksandra Zajączek; a memorial plaque to Baroque painter Szymon Czechowicz (who painted for Polotsk, Vitebsk, Minsk, and Vilnius); and a sarcophagus holding the heart of King John III Sobieski."
+    },
+    "image": "",
+    "links": [
+      {
+        "title": "Wikidata: Q11745762",
+        "url": "https://www.wikidata.org/wiki/Q11745762"
+      }
+    ],
+    "tags": [
+      "Варшава",
+      "Польшча",
+      "касцёл",
+      "крыпта",
+      "Храптовіч",
+      "Тызенгаўз",
+      "Чаховіч"
+    ],
+    "personId": "joachim-chreptowicz",
+    "personIds": [
+      "joachim-chreptowicz",
+      "szymon-czechowicz"
+    ],
+    "mustSee": false,
+    "wikidataId": "Q11745762"
   }
 ];
