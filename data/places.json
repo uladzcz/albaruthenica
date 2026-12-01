@@ -27415,5 +27415,55 @@
     ],
     "mustSee": false,
     "wikidataId": "Q11745762"
+  },
+  {
+    "id": "warsaw-tsikhanouskaya-office",
+    "title": {
+      "by": "Офіс Святланы Ціханоўскай і беларуская грамадская прастора ў Варшаве (plac Konstytucji, 6)",
+      "ru": "Офис Светланы Тихановской и белорусское общественное пространство в Варшаве (plac Konstytucji, 6)",
+      "en": "Office of Sviatlana Tsikhanouskaya & Belarusian Public Space in Warsaw (plac Konstytucji 6)"
+    },
+    "category": "culture",
+    "country": {
+      "by": "Польшча",
+      "ru": "Польша",
+      "en": "Poland"
+    },
+    "city": {
+      "by": "Варшава",
+      "ru": "Варшава",
+      "en": "Warsaw"
+    },
+    "coordinates": [
+      52.222338,
+      21.017222
+    ],
+    "unverifiedCoordinates": false,
+    "description": {
+      "by": "Адрас: plac Konstytucji 6, Варшава (Śródmieście). Офіс Святланы Ціханоўскай і адкрытая беларуская грамадская прастора, адкрытыя ў Варшаве ў лістападзе 2026 г. Знакавае гістарычнае месца для польскага і еўрапейскага вызвольнага руху: у гэтым памяшканні ў 1980-я гады месцілася легендарная кавярня «Niespodzianka», а ў 1989 г. працаваў варшаўскі выбарчы штаб руху «Салідарнасць».",
+      "ru": "Адрес: plac Konstytucji 6, Варшава (Śródmieście). Офис Светланы Тихановской и открытое белорусское общественное пространство, открытые в Варшаве в ноябре 2026 г. Помещение расположено в знаковом историческом месте — бывшем кафе «Niespodzianka», где в 1989 г. работал варшавский избирательный штаб польской «Солидарности».",
+      "en": "Address: plac Konstytucji 6, Warsaw (Śródmieście). The Warsaw Office of Sviatlana Tsikhanouskaya and open Belarusian public space, opened in November 2026. The venue occupies a landmark site of European democratic history—the former 'Niespodzianka' café that served as the Warsaw electoral headquarters of Poland's Solidarity movement in 1989."
+    },
+    "image": "",
+    "links": [
+      {
+        "title": "Белсат: Офіс у Варшаве",
+        "url": "https://belsat.eu/96700452/ofis-u-varszavie"
+      },
+      {
+        "title": "Euroradio: Дзень перараджэння — як Офіс Ціханоўскай адкрыўся ў Варшаве",
+        "url": "https://euroradio.fm/dzen-peranaradzhennya-yak-ofis-cikhanouskay-adkryusya-u-varshave"
+      }
+    ],
+    "tags": [
+      "Варшава",
+      "Польшча",
+      "беларуская дыяспара",
+      "сучаснасць",
+      "Салідарнасць"
+    ],
+    "personIds": [],
+    "mustSee": false,
+    "wikidataId": null
   }
 ]
