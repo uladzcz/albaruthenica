@@ -4307,7 +4307,8 @@
     "personId": "francisak-bahusevic",
     "personIds": [
       "francisak-bahusevic",
-      "maksim-bahdanovich"
+      "maksim-bahdanovich",
+      "waclawa-fleury"
     ],
     "mustSee": false,
     "wikidataId": null
@@ -4489,7 +4490,9 @@
     ],
     "personId": "ferdynand-ruszczyc",
     "personIds": [
-      "ferdynand-ruszczyc"
+      "ferdynand-ruszczyc",
+      "liudamir-rahouski",
+      "maryja-zaluskaya"
     ],
     "mustSee": false,
     "wikidataId": null
@@ -4853,7 +4856,8 @@
     ],
     "personId": "yanka-kupala",
     "personIds": [
-      "yanka-kupala"
+      "yanka-kupala",
+      "liudamir-rahouski"
     ],
     "mustSee": false,
     "wikidataId": null
@@ -5184,7 +5188,8 @@
       "kanuty-rusiecki",
       "leon-borowski",
       "ignat-zdanovich",
-      "jozef-czechowicz"
+      "jozef-czechowicz",
+      "waclawa-fleury"
     ],
     "mustSee": true,
     "items": [
@@ -27026,5 +27031,337 @@
     ],
     "mustSee": false,
     "wikidataId": "Q3581916"
+  },
+  {
+    "id": "vilnia-dom-flery-svencioniu-12",
+    "title": {
+      "by": "Дом сям’і Флеры ў калоніі Мантвіла ў Вільні (Švenčionių, 12)",
+      "ru": "Дом семьи Флери в колонии Монтвилла в Вильнюсе (Švenčionių, 12)",
+      "en": "Fleury Family House in Montwiłł Colony, Vilnius (Švenčionių g. 12)"
+    },
+    "category": "historical",
+    "country": {
+      "by": "Літва",
+      "ru": "Литва",
+      "en": "Lithuania"
+    },
+    "city": {
+      "by": "Вільня",
+      "ru": "Вильнюс",
+      "en": "Vilnius"
+    },
+    "coordinates": [
+      54.673344,
+      25.301757
+    ],
+    "description": {
+      "by": "Адрас: Švenčionių g. 12 (гістарычная вуліца Свянцянская / Першы Віцебскі праезд у калоніі банкаўскіх дамоў Юзафа Мантвіла каля могілак Росы). У гэты ўласны дом сям’я знакамітага віленскага фатографа Станіслава Філіберта Флеры пераехала ў 1902 г. Менавіта сюды ў 1913 г. вярнулася з Пецярбурга яго дачка, мастачка Вацлава Флеры — у гэты перыяд яна стварыла знакамітую эмблему «Белы лебедзь» для «Вянка» Максіма Багдановіча і беларускіх кніг, выдадзеных за сродкі Магдалены Радзівіл. Пасля вяртання з Петраграда ў канцы 1918 г. Вацлава Флеры жыла ў гэтым доме з маці Феліцыяй да самай рэпатрыяцыі ў 1945 г. Побач на Віцебскай вуліцы жылі пісьменнікі і публіцысты браты Станіслаў і Юзаф Мацкевічы, якія пакінулі цёплыя ўспаміны пра сям’ю Флеры.",
+      "ru": "Адрес: Švenčionių g. 12 (бывш. ул. Свенцянская в колонии Юзефа Монтвилла возле кладбища Росы). Сюда в 1902 г. переехала семья выдающегося виленского фотографа Станислава Филиберта Флери. Здесь в 1913 г. жила его дочь, художница Вацлава Флери, создавшая знаменитый знак «Белый лебедь» для «Вянка» Максима Богдановича. Она жила в этом доме с 1918 по 1945 г., сохранив бесценный фотоархив отца.",
+      "en": "Address: Švenčionių g. 12 (formerly Święciańska St. in Józef Montwiłł's housing colony near Rasos Cemetery). In 1902, renowned Vilnius photographer Stanisław Filibert Fleury moved his family here. In 1913, his daughter, artist Wacława Fleury, stayed here while creating the famous 'White Swan' emblem for Maksim Bahdanovich's 'Vianok'. She lived in this house from late 1918 until 1945, safeguarding her father's photographic archive."
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Lebied%C5%BA_coat_of_arms_on_the_first_edition_of_Vianok_%281913%29.jpg",
+    "links": [
+      {
+        "title": "Наша Ніва: Кім была і куды знікла мастачка, якая намалявала белага лебедзя на «Вянок» Багдановіча",
+        "url": "https://nashaniva.com/409454"
+      }
+    ],
+    "tags": [
+      "Вільня",
+      "Беларуская Вільня",
+      "Флеры",
+      "Вянок",
+      "Багдановіч"
+    ],
+    "personId": "waclawa-fleury",
+    "personIds": [
+      "waclawa-fleury"
+    ],
+    "mustSee": false,
+    "wikidataId": null
+  },
+  {
+    "id": "vilnia-shkola-swit-fleury",
+    "title": {
+      "by": "Пачатковая школа № 22 «Świt» на Малой Пагулянцы — месца працы Вацлавы Флеры",
+      "ru": "Начальная школа № 22 «Świt» на Малой Погулянке — место работы Вацлавы Флери",
+      "en": "Elementary School No. 22 'Świt' on Mała Pohulanka (Wacława Fleury's Workplace)"
+    },
+    "category": "historical",
+    "country": {
+      "by": "Літва",
+      "ru": "Литва",
+      "en": "Lithuania"
+    },
+    "city": {
+      "by": "Вільня",
+      "ru": "Вильнюс",
+      "en": "Vilnius"
+    },
+    "coordinates": [
+      54.682633,
+      25.2756
+    ],
+    "description": {
+      "by": "Адрас: K. Kalinausko g. 4 (гістарычная вул. Малая Пагулянка, 4 / 8, Вільня). На працягу ўсяго міжваеннага перыяду (1919–1939) Вацлава Флеры працавала тут настаўніцай малявання і ручной працы, а таксама дырэктаркай пачатковай школы № 22 «Świt», якой апекавалася Таварыства апекі над дзецьмі. Разам з калегай і сяброўкай Антанінай Свідзінскай яна ўкараніла тут наватарскую дальтонскую сістэму навучання і гарцэрскія метады выхавання, зрабіўшы школу адной з самых вядомых эксперыментальных навучальных устаноў міжваеннай Польшчы.",
+      "ru": "Адрес: K. Kalinausko g. 4 (бывш. Малая Погулянка, 4 / 8, Вильнюс). В 1919–1939 гг. Вацлава Флери работала здесь учительницей рисования и директором начальной школы № 22 «Świt», превратив её вместе с Антониной Свидзинской в известную новаторскую школу.",
+      "en": "Address: K. Kalinausko g. 4 (historically Mała Pohulanka 4 / 8, Vilnius). Throughout 1919–1939, Wacława Fleury taught drawing and served as director of Elementary School No. 22 'Świt' here. Together with Antonina Świdzińska, she introduced the Dalton Plan and scouting methods, making it one of the most innovative schools in interwar Poland."
+    },
+    "image": "",
+    "links": [
+      {
+        "title": "Наша Ніва: Вацлава Флеры",
+        "url": "https://nashaniva.com/409454"
+      }
+    ],
+    "tags": [
+      "Вільня",
+      "адукацыя",
+      "Флеры"
+    ],
+    "personId": "waclawa-fleury",
+    "personIds": [
+      "waclawa-fleury"
+    ],
+    "mustSee": false,
+    "wikidataId": null
+  },
+  {
+    "id": "sopot-cmentarz-fleury-swidzinska",
+    "title": {
+      "by": "Магіла Вацлавы Флеры і Антаніны Свідзінскай на Каталіцкіх могілках у Сопаце",
+      "ru": "Могила Вацлавы Флери и Антонины Свидзинской на Католическом кладбище в Сопоте",
+      "en": "Grave of Wacława Fleury and Antonina Świdzińska at the Catholic Cemetery in Sopot"
+    },
+    "category": "grave",
+    "country": {
+      "by": "Польшча",
+      "ru": "Польша",
+      "en": "Poland"
+    },
+    "city": {
+      "by": "Сопат",
+      "ru": "Сопот",
+      "en": "Sopot"
+    },
+    "coordinates": [
+      54.449998,
+      18.548683
+    ],
+    "description": {
+      "by": "Адрас: Cmentarz Katolicki w Sopocie, ul. Malczewskiego, Sopot, Польшча. Агульнае пахаванне выбітнай віленскай мастачкі, аўтаркі знака «Белы лебедзь» для «Вянка» Максіма Багдановіча Вацлавы Флеры (1888–1983) і яе віленскай сяброўкі, педагога і вязня савецкіх лагераў Антаніны Свідзінскай (1891–1966). Пасля выгнання з Вільні ў 1945 г. Вацлава Флеры пражыла ў Сопаце амаль сорак гадоў, дала прытулак вызваленай з лагера Свідзінскай і памерла тут 10 мая 1983 г. ва ўзросце 94 гадоў. На помніку змешчана супольная эпітафія «Harcmistrzynie».",
+      "ru": "Адрес: Cmentarz Katolicki w Sopocie, ul. Malczewskiego, Сопот, Польша. Общая могила виленской художницы, автора «Белого лебедя» на «Вянке» М. Богдановича Вацлавы Флери (1888–1983) и её соратницы Антонины Свидзинской (1891–1966) с эпитафией «Harcmistrzynie».",
+      "en": "Address: Cmentarz Katolicki w Sopocie, ul. Malczewskiego, Sopot, Poland. Joint grave of Vilnius artist Wacława Fleury (1888–1983), creator of the 'White Swan' emblem for Maksim Bahdanovich's 'Vianok', and her lifelong Vilnius colleague Antonina Świdzińska (1891–1966), bearing the epitaph 'Harcmistrzynie'."
+    },
+    "image": "",
+    "links": [
+      {
+        "title": "Наша Ніва: Вацлава Флеры",
+        "url": "https://nashaniva.com/409454"
+      }
+    ],
+    "tags": [
+      "магіла",
+      "Сопат",
+      "Польшча",
+      "Флеры"
+    ],
+    "personId": "waclawa-fleury",
+    "personIds": [
+      "waclawa-fleury"
+    ],
+    "mustSee": false,
+    "wikidataId": null
+  },
+  {
+    "id": "vilnia-zvyarynets-zaluskaya",
+    "title": {
+      "by": "Звярынец на беразе Віліі — гісторыя Марыі Залускай, Фердынанда Рушчыца і беларускага хору Рагоўскага",
+      "ru": "Зверинец на берегу Вилии — история Марии Залуской, Фердинанда Рущица и белорусского хора Роговского",
+      "en": "Žvėrynas Neris Riverbank — Story of Maria Załuska, Ferdynand Ruszczyc, and Rahouski's Belarusian Choir"
+    },
+    "category": "historical",
+    "country": {
+      "by": "Літва",
+      "ru": "Литва",
+      "en": "Lithuania"
+    },
+    "city": {
+      "by": "Вільня",
+      "ru": "Вильнюс",
+      "en": "Vilnius"
+    },
+    "coordinates": [
+      54.694633,
+      25.251033
+    ],
+    "description": {
+      "by": "Віленскае прадмесце Звярынец (Žvėrynas) на беразе Віліі, звязанае з драматычнай старонкай віленскай беларускай і мастацкай гісторыі пачатку XX ст. Тут знаходзілася лецішча сям’і таленавітай музыканткі, выпускніцы Маскоўскай кансерваторыі і спявачкі беларускага хору Людаміра Рагоўскага Марыі Залускай («Малой», 1889–1913). У 1909–1911 гг. паміж ёй і мастаком Фердынандам Рушчыцам трывалі блізкія адносіны, зафіксаваныя ў ягоных дзённіках (у тым ліку шпацыры па беразе Віліі ў бок Каралінак). Пасля разрыву з мастаком 16 сакавіка 1913 г. Марыя Залуская трагічна загінула на гэтым беразе Віліі. Паводле ўспамінаў Антона Луцкевіча, смерць харысткі Рагоўскага моцна ўзрушыла беларускае асяроддзе Вільні і прывяла да адчужэння паміж Рушчыцам і многімі віленчукамі.",
+      "ru": "Виленское предместье Зверинец (Žvėrynas) на берегу Вилии, где находилась дача семьи талантливой пианистки и певицы белорусского хора Людомира Роговского Марии Залуской («Малой», 1889–1913). 16 марта 1913 г. после разрыва с Фердинандом Рущицем она трагически погибла на этом берегу Вилии, что привело к охлаждению отношений между Рущицем и белорусской средой Вильны.",
+      "en": "The Žvėrynas district on the Neris riverbank in Vilnius, where the family summer house of musician and Belarusian Choir singer Maria Załuska ('Mała', 1889–1913) stood. After a romantic relationship with painter Ferdynand Ruszczyc (1909–1911) and their subsequent separation, Załuska tragically died on this riverbank on March 16, 1913—an event that deeply affected Anton Lutskievič and Vilnius's Belarusian community."
+    },
+    "image": "",
+    "links": [
+      {
+        "title": "Наша Ніва: Таямніца трагедыі на віленскім Звярынцы",
+        "url": "https://nashaniva.com/409953"
+      }
+    ],
+    "tags": [
+      "Вільня",
+      "Звярынец",
+      "Рушчыц",
+      "Залуская",
+      "Рагоўскі"
+    ],
+    "personId": "maryja-zaluskaya",
+    "personIds": [
+      "maryja-zaluskaya",
+      "ferdynand-ruszczyc",
+      "liudamir-rahouski"
+    ],
+    "mustSee": false,
+    "wikidataId": null
+  },
+  {
+    "id": "lublin-tablica-rogowskiego",
+    "title": {
+      "by": "Мемарыяльная дошка Людаміру Міхалу Рагоўскаму ў Любліне (Kamienica Pod Czarnym Orłem)",
+      "ru": "Мемориальная доска Людомиру Михалу Роговскому в Люблине",
+      "en": "Memorial Plaque to Ludomir Michał Rogowski in Lublin"
+    },
+    "category": "plaque",
+    "country": {
+      "by": "Польшча",
+      "ru": "Польша",
+      "en": "Poland"
+    },
+    "city": {
+      "by": "Люблін",
+      "ru": "Люблин",
+      "en": "Lublin"
+    },
+    "coordinates": [
+      51.247556,
+      22.566494
+    ],
+    "description": {
+      "by": "Адрас: ul. Bramowa 1 (камяніца «Пад Чорным Арлом» каля Кракаўскай брамы, Стары горад, Люблін). Памятная дошка ў гонар кампазітара і дырыжора Людаміра Міхала Рагоўскага (1881–1954), які нарадзіўся ў Любліне. У 1909–1911 гг. Рагоўскі працаваў у Вільні, дзе стаў адным з першапраходцаў беларускай прафесійнай музыкі: узначаліў беларускі хор, напісаў «Сюіту беларускую», стварыў музыку для тэатра Ігната Буйніцкага і першую мелодыю на верш Янкі Купалы «А хто там ідзе?».",
+      "ru": "Адрес: ul. Bramowa 1 (каменица «Под Чёрным Орлом» у Краковских ворот, Люблин). Памятная доска в честь уроженца Люблина композитора Людомира Михала Роговского (1881–1954), руководителя Белорусского хора в Вильне и автора первой музыки на стихи Я. Купалы «А хто там ідзе?».",
+      "en": "Address: ul. Bramowa 1 (Kamienica Pod Czarnym Orłem by Kraków Gate, Old Town, Lublin). Commemorative plaque honoring Lublin-born composer and conductor Ludomir Michał Rogowski (1881–1954), who in 1909–1911 led the Belarusian Choir in Vilnius and wrote the first musical setting of Yanka Kupala's 'A khto tam idzie?'."
+    },
+    "image": "",
+    "links": [
+      {
+        "title": "Вікіпедыя: Людамір Міхал Рагоўскі",
+        "url": "https://be.wikipedia.org/wiki/%D0%9B%D1%8E%D0%B4%D0%B0%D0%BC%D1%96%D1%80_%D0%9C%D1%96%D1%85%D0%B0%D0%BB_%D0%A0%D0%B0%D0%B3%D0%BE%D1%9E%D1%81%D0%BA%D1%96"
+      }
+    ],
+    "tags": [
+      "Люблін",
+      "Польшча",
+      "Рагоўскі",
+      "музыка"
+    ],
+    "personId": "liudamir-rahouski",
+    "personIds": [
+      "liudamir-rahouski"
+    ],
+    "mustSee": false,
+    "wikidataId": null
+  },
+  {
+    "id": "dubrovnik-samostan-sv-jakova-rogowski",
+    "title": {
+      "by": "Кляштар святога Якава ў Дуброўніку — месца жыцця і творчасці Людаміра Міхала Рагоўскага",
+      "ru": "Монастырь святого Иакова в Дубровнике — место жизни и творчества Людомира Михала Роговского",
+      "en": "St. James Monastery in Dubrovnik — Residence of Ludomir Michał Rogowski"
+    },
+    "category": "historical",
+    "country": {
+      "by": "Харватыя",
+      "ru": "Хорватия",
+      "en": "Croatia"
+    },
+    "city": {
+      "by": "Дуброўнік",
+      "ru": "Дубровник",
+      "en": "Dubrovnik"
+    },
+    "coordinates": [
+      42.635222,
+      18.13075
+    ],
+    "description": {
+      "by": "Адрас: Ulica Vlaha Bukovca 18, Sveti Jakov, Дуброўнік, Харватыя. Старажытны бенедыкцінскі кляштар на беразе Адрыятычнага мора, дзе з 1926 г. да сваёй смерці ў 1954 г. жыў і працаваў кампазітар і дырыжор Людамір Міхал Рагоўскі — стваральнік «Сюіты беларускай», опэры «Купала» і першы аўтар музыкі на верш Янкі Купалы «А хто там ідзе?». На сцяне кляштара ўсталяваная мемарыяльная дошка ў гонар кампазітара.",
+      "ru": "Адрес: Ulica Vlaha Bukovca 18, Sveti Jakov, Дубровник, Хорватия. Бенедиктинский монастырь на берегу Адриатического моря, где с 1926 по 1954 г. жил и творил композитор Людомир Михал Роговский — автор «Белорусской сюиты», оперы «Купала» и первой музыки на стихотворение Янки Купалы «А хто там ідзе?».",
+      "en": "Address: Ulica Vlaha Bukovca 18, Sveti Jakov, Dubrovnik, Croatia. Historic Benedictine monastery overlooking the Adriatic Sea where composer Ludomir Michał Rogowski—author of the 'Belarusian Suite', opera 'Kupała', and the first musical setting of Yanka Kupala's 'A khto tam idzie?'—lived and composed from 1926 until his death in 1954. A memorial plaque honors him on the monastery wall."
+    },
+    "image": "",
+    "links": [
+      {
+        "title": "Вікіпедыя: Людамір Міхал Рагоўскі",
+        "url": "https://be.wikipedia.org/wiki/%D0%9B%D1%8E%D0%B4%D0%B0%D0%BC%D1%96%D1%80_%D0%9C%D1%96%D1%85%D0%B0%D0%BB_%D0%A0%D0%B0%D0%B3%D0%BE%D1%9E%D1%81%D0%BA%D1%96"
+      }
+    ],
+    "tags": [
+      "Дуброўнік",
+      "Харватыя",
+      "Рагоўскі",
+      "музыка"
+    ],
+    "personId": "liudamir-rahouski",
+    "personIds": [
+      "liudamir-rahouski"
+    ],
+    "mustSee": false,
+    "wikidataId": null
+  },
+  {
+    "id": "dubrovnik-boninovo-rogowski-grave",
+    "title": {
+      "by": "Магіла Людаміра Міхала Рагоўскага на могілках Банінова ў Дуброўніку",
+      "ru": "Могила Людомира Михала Роговского на кладбище Бониново в Дубровнике",
+      "en": "Grave of Ludomir Michał Rogowski at Boninovo Cemetery in Dubrovnik"
+    },
+    "category": "grave",
+    "country": {
+      "by": "Харватыя",
+      "ru": "Хорватия",
+      "en": "Croatia"
+    },
+    "city": {
+      "by": "Дуброўнік",
+      "ru": "Дубровник",
+      "en": "Dubrovnik"
+    },
+    "coordinates": [
+      42.646694,
+      18.097361
+    ],
+    "description": {
+      "by": "Адрас: Groblje Boninovo, Дуброўнік, Харватыя. Месца спачыну кампазітара і дырыжора Людаміра Міхала Рагоўскага (1881–1954), які ў 1909–1911 гг. у Вільні кіраваў беларускім хорам, супрацоўнічаў з Ігнатам Буйніцкім і Янкам Купалам, а апошнія 28 гадоў жыцця правёў у Дуброўніку. Яго пахаванне ў сакавіку 1954 г. увайшло ў гісторыю горада як адно з найбольш урачыстых развітанняў з дзеячом культуры.",
+      "ru": "Адрес: Groblje Boninovo, Дубровник, Хорватия. Могила композитора Людомира Михала Роговского (1881–1954), руководителя Белорусского хора в Вильне, проведшего последние 28 лет жизни в Дубровнике.",
+      "en": "Address: Groblje Boninovo, Dubrovnik, Croatia. Resting place of composer and conductor Ludomir Michał Rogowski (1881–1954), leader of the Belarusian Choir in Vilnius (1910) who spent his final 28 years in Dubrovnik."
+    },
+    "image": "",
+    "links": [
+      {
+        "title": "Вікіпедыя: Людамір Міхал Рагоўскі",
+        "url": "https://be.wikipedia.org/wiki/%D0%9B%D1%8E%D0%B4%D0%B0%D0%BC%D1%96%D1%80_%D0%9C%D1%96%D1%85%D0%B0%D0%BB_%D0%A0%D0%B0%D0%B3%D0%BE%D1%9E%D1%81%D0%BA%D1%96"
+      }
+    ],
+    "tags": [
+      "магіла",
+      "Дуброўнік",
+      "Харватыя",
+      "Рагоўскі"
+    ],
+    "personId": "liudamir-rahouski",
+    "personIds": [
+      "liudamir-rahouski"
+    ],
+    "mustSee": false,
+    "wikidataId": null
   }
 ]

@@ -27,7 +27,8 @@
       "vilnia-ndg-ruszczyc",
       "vilnia-vilenskaya-mastatskaya-akademiya",
       "vilnius-picture-gallery-rusiecki-ruszczyc",
-      "warsaw-mnw-wankowicz-ruszczyc"
+      "warsaw-mnw-wankowicz-ruszczyc",
+      "vilnia-zvyarynets-zaluskaya"
     ],
     "wikidataId": "Q1392368"
   },
@@ -4608,5 +4609,90 @@
       "paris-saint-jean-baptiste-belleville-wyganowski"
     ],
     "wikidataId": "Q123753579"
+  },
+  {
+    "id": "waclawa-fleury",
+    "name": {
+      "by": "Вацлава Флеры",
+      "ru": "Вацлава Флери",
+      "en": "Wacława Fleury"
+    },
+    "dates": "1888–1983",
+    "role": {
+      "by": "Віленская мастачка, кніжны графік, аўтарка эмблемы «Белы лебедзь» на «Вянку» М. Багдановіча, педагог і гарцмістрыня",
+      "ru": "Виленская художница, книжный график, автор эмблемы «Белый лебедь» на «Вянке» М. Богдановича, педагог",
+      "en": "Vilnius painter, book illustrator, creator of the 'White Swan' emblem on M. Bahdanovich's 'Vianok', educator"
+    },
+    "bio": {
+      "by": "Нарадзілася 10 кастрычніка 1888 г. у Вільні ў сям’і выбітнага віленскага фатографа і мастака Станіслава Філіберта Флеры. Вучылася ў Віленскай рысавальнай школе Івана Трутнева і ў Пецярбургскай акадэміі мастацтваў (у класах Я. Цянглінскага, Т. Дмахоўскага, М. Самокіша; скончыла ў 1917 г.). У 1913 г. стварыла знакамітую выдавецкую марку «Белы лебедзь» (на аснове герба Завішаў — фундатаркі Магдалены Радзівіл) для тытульнага аркуша зборніка Максіма Багдановіча «Вянок» і выданняў Беларускага выдавецкага таварыства (Я. Коласа, М. Гарэцкага, К. Буйло, Ядвігіна Ш.). Ілюстравала беларускія календары, граматыку «Зорка» Аляксандры Смоліч (1919), творы У. Сыракомлі і Лаздзіну Пяледы. У 1919–1939 гг. выкладала і была дырэктаркай віленскай школы № 22 «Świt». Удзельнічала ў антынацысцкім падполлі (ZWZ–АК). У 1945 г. пераехала ў Сопат (Польшча), захаваўшы і вывезшы з Вільні больш за 500 унікальных фотаздымкаў свайго бацькі. Памерла 10 мая 1983 г. у Сопаце.",
+      "ru": "Родилась 10 октября 1888 г. в Вильне в семье известного виленского фотографа и художника Станислава Филиберта Флери. Училась в Виленской рисовальной школе И. Трутнева и Петербургской академии художеств (окончила в 1917 г.). В 1913 г. создала знаменитую издательскую марку «Белый лебедь» (на основе герба Завишей — меценатки Магдалены Радзивилл) для титульного листа сборника Максима Богдановича «Вянок» и книг Белорусского издательского общества. Иллюстрировала белорусские календари и учебник «Зорка» А. Смолич (1919). В 1919–1939 гг. руководила виленской школой № 22 «Świt», участвовала в антинацистском подполье. В 1945 г. переехала в Сопот, сохранив значительную часть фотоархива отца. Умерла 10 мая 1983 г. в Сопоте.",
+      "en": "Born October 10, 1888 in Vilnius to renowned Vilnius photographer and painter Stanisław Filibert Fleury. Studied at the Vilnius Drawing School and the Imperial Academy of Arts in Saint Petersburg (graduated 1917). In 1913, she created the iconic 'White Swan' publisher's mark (inspired by the Zawisza coat of arms of patron Magdalena Radziwiłł) for Maksim Bahdanovich's 'Vianok' and Belarusian Publishing Society editions. She illustrated Belarusian calendars and Aliaksandra Smolich's primer 'Zorka' (1919). From 1919 to 1939 she taught at and directed School No. 22 'Świt' in Vilnius, and joined the anti-Nazi resistance (ZWZ-AK). Resettled in Sopot, Poland in 1945, saving over 500 of her father's historic Vilnius photographs. Died May 10, 1983 in Sopot."
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Lebied%C5%BA_coat_of_arms_on_the_first_edition_of_Vianok_%281913%29.jpg",
+    "wiki": "https://nashaniva.com/409454",
+    "placeIds": [
+      "vilnia-dom-flery-svencioniu-12",
+      "vilnia-shkola-swit-fleury",
+      "vilnia-drukarnya-martsina-kukhty-1911-1921",
+      "vilnia-bernardynskiya-mohilki-dze-pakhavany-stanisla",
+      "sopot-cmentarz-fleury-swidzinska"
+    ],
+    "wikidataId": null
+  },
+  {
+    "id": "liudamir-rahouski",
+    "name": {
+      "by": "Людамір Міхал Рагоўскі",
+      "ru": "Людомир Михал Роговский",
+      "en": "Ludomir Michał Rogowski"
+    },
+    "dates": "1881–1954",
+    "role": {
+      "by": "Кампазітар, дырыжор, кіраўнік Беларускага хору ў Вільні (1910), аўтар першай музыкі на верш Я. Купалы «А хто там ідзе?»",
+      "ru": "Композитор, дирижёр, руководитель Белорусского хора в Вильне (1910), автор первой музыки на стихотворение Я. Купалы «А хто там ідзе?»",
+      "en": "Composer, conductor, leader of the Belarusian Choir in Vilnius (1910), first composer to set Yanka Kupala's 'A khto tam idzie?' to music"
+    },
+    "bio": {
+      "by": "Нарадзіўся 3 кастрычніка 1881 г. у Любліне. Скончыў Варшаўскую кансерваторыю (1906), удасканальваўся ў Лейпцыгу, Мюнхене, Рыме і Парыжы. У 1909–1911 гг. жыў у Вільні, уваходзіў у гурток Фердынанда Рушчыца «Банда» на Зарэччы. Кіраваў беларускім хорам пры Беларускім музычна-драматычным гуртку, пісаў музыку для трупы Ігната Буйніцкага, стварыў «Сюіту беларускую» (1910), уклаў «Беларускі песеннік з нотамі для народных і школьных хароў» (1911) і ўпершыню паклаў на музыку верш Янкі Купалы «А хто там ідзе?». Пазней працаваў у Варшаве і Парыжы, а з 1926 г. да канца жыцця жыў у кляштары св. Якава ў Дуброўніку (Харватыя), дзе і памёр 13 сакавіка 1954 г.",
+      "ru": "Родился 3 октября 1881 г. в Люблине. Окончил Варшавскую консерваторию (1906). В 1909–1911 гг. жил в Вильне, входил в кружок Фердинанда Рущица «Банда». Руководил белорусским хором при Белорусском музыкально-драматическом кружке, писал музыку для труппы Игната Буйницкого, создал «Белорусскую сюиту» (1910), составил «Белорусский песенник с нотами» (1911) и первым положил на музыку стихотворение Янки Купалы «А хто там ідзе?». С 1926 г. жил в монастыре св. Иакова в Дубровнике (Хорватия), где умер 13 марта 1954 г.",
+      "en": "Born October 3, 1881 in Lublin. Graduated from the Warsaw Conservatory (1906). Between 1909 and 1911 he lived in Vilnius, joining Ferdynand Ruszczyc's artistic circle 'Banda'. He directed the Belarusian Choir at the Belarusian Musical and Dramatic Circle, composed music for Ignat Buinicki's theatre troupe, wrote the 'Belarusian Suite' (1910), compiled the 'Belarusian Songbook with Notes' (1911), and was the first to set Yanka Kupala's iconic poem 'A khto tam idzie?' to music. From 1926 until his death on March 13, 1954, he lived at St. James Monastery in Dubrovnik, Croatia."
+    },
+    "image": "",
+    "wiki": "https://be.wikipedia.org/wiki/%D0%9B%D1%8E%D0%B4%D0%B0%D0%BC%D1%96%D1%80_%D0%9C%D1%96%D1%85%D0%B0%D0%BB_%D0%A0%D0%B0%D0%B3%D0%BE%D1%9E%D1%81%D0%BA%D1%96",
+    "placeIds": [
+      "vilnia-dom-rushchytsa",
+      "vilnia-klub-sokal",
+      "vilnia-zvyarynets-zaluskaya",
+      "lublin-tablica-rogowskiego",
+      "dubrovnik-samostan-sv-jakova-rogowski",
+      "dubrovnik-boninovo-rogowski-grave"
+    ],
+    "wikidataId": "Q3918895"
+  },
+  {
+    "id": "maryja-zaluskaya",
+    "name": {
+      "by": "Марыя Залуская («Малая»)",
+      "ru": "Мария Залуская («Малая»)",
+      "en": "Maria Załuska ('Mała')"
+    },
+    "dates": "1889–1913",
+    "role": {
+      "by": "Спявачка беларускага хору Людаміра Рагоўскага, музыкантка, гераіня віленскай культурнай хронікі 1909–1913 гг.",
+      "ru": "Певица белорусского хора Людомира Роговского, музыкант, героиня виленской культурной хроники 1909–1913 гг.",
+      "en": "Singer in Liudamir Rahouski's Belarusian Choir, musician, figure of Vilnius cultural circles (1909–1913)"
+    },
+    "bio": {
+      "by": "Паходзіла з заможнай віленскай сям’і (маці мела лецішча на Звярынцы). Скончыла Маскоўскую кансерваторыю, давала прыватныя ўрокі ў Вільні і спявала ў беларускім хоры Людаміра Рагоўскага, дзякуючы чаму была добра знаёмая з Антонам Луцкевічам і віленскім беларускім асяродкам. У 1909–1911 гг. яе звязвалі блізкія адносіны з мастаком Фердынандам Рушчыцам (у ягоным дзённіку яна фігуруе пад мянушкай «Малая»). Пасля ад’езду ў драматычную школу ў Варшаве (аднакурсніца Полы Негры) і разрыву з Рушчыцам 16 сакавіка 1913 г. трагічна скончыла жыццё на беразе Віліі на віленскім Звярынцы. Яе смерць моцна ўзрушыла беларускую супольнасць Вільні і прывяла да ахаладжэння адносін паміж Рушчыцам і Антонам Луцкевічам.",
+      "ru": "Происходила из состоятельной виленской семьи (дача на Зверинце). Окончила Московскую консерваторию, пела в белорусском хоре Людомира Роговского, была знакома с Антоном Луцкевичем и белорусскими деятелями Вильны. В 1909–1911 гг. её связывали близкие отношения с художником Фердинандом Рущицем (в его дневнике упоминается как «Малая»). 16 марта 1913 г. трагически покончила с собой на берегу Вилии в Зверинце.",
+      "en": "Born to a prosperous Vilnius family with a summer house in Žvėrynas. She studied at the Moscow Conservatory, sang in Liudamir Rahouski's Belarusian Choir in Vilnius, and was well known in Anton Lutskievič's Belarusian circle. Between 1909 and 1911 she had a close relationship with painter Ferdynand Ruszczyc (appearing as 'Mała' in his diaries). After studying drama in Warsaw alongside Pola Negri and experiencing a painful rift with Ruszczyc, she tragically took her own life on the Neris riverbank in Žvėrynas on March 16, 1913, deeply shaking Vilnius's Belarusian community."
+    },
+    "image": "",
+    "wiki": "https://nashaniva.com/409953",
+    "placeIds": [
+      "vilnia-zvyarynets-zaluskaya",
+      "vilnia-dom-rushchytsa"
+    ],
+    "wikidataId": null
   }
 ]

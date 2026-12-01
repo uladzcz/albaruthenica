@@ -1561,13 +1561,20 @@ body {
   right: 1.5rem;
   background: #18181b;
   color: #ffffff;
-  padding: 0.5rem 0.85rem;
-  border-radius: 0;
-  font-size: 0.78rem;
+  padding: 0.65rem 1rem;
+  border-radius: 4px;
+  font-size: 0.84rem;
   font-weight: 600;
   z-index: 3000;
   display: none;
   border: 1px solid #27272a;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+.toast.toast-success {
+  background: #14532d;
+  border-color: #16a34a;
+  color: #f0fdf4;
 }
 
 /* Admin Queue list */
@@ -2495,6 +2502,8 @@ body {
 .pick-coords-popup {
   padding: 6px 4px 2px;
   text-align: center;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .pick-coords-popup .popup-title {
@@ -2525,8 +2534,14 @@ body {
 
 .pick-coords-popup .popup-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
   justify-content: center;
+}
+
+.pick-coords-popup .popup-actions .btn {
+  white-space: nowrap;
+  flex: 1 1 auto;
 }
 
 .temp-pick-marker-icon {

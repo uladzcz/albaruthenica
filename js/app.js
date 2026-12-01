@@ -1413,7 +1413,8 @@ function checkUrlHash() {
 }
 
 // Toast notification helper
-function showToast(msg) {
+let toastTimer = null;
+function showToast(msg, type = 'info') {
   let toast = document.getElementById('toast');
   if (!toast) {
     toast = document.createElement('div');
@@ -1422,10 +1423,12 @@ function showToast(msg) {
     document.body.appendChild(toast);
   }
   toast.textContent = msg;
+  toast.classList.toggle('toast-success', type === 'success');
   toast.style.display = 'block';
-  setTimeout(() => {
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
     toast.style.display = 'none';
-  }, 3000);
+  }, type === 'success' ? 4500 : 3200);
 }
 
 // Setup Event Listeners
@@ -2728,6 +2731,12 @@ function startPlaceCoordinateCorrection(placeId) {
   cleanUpPickMarker();
   closePlaceDetail();
 
+  // Hide the original marker while editing so there aren't two overlapping icons
+  const origMarker = markersMap.get(placeId);
+  if (origMarker && markerCluster.hasLayer(origMarker)) {
+    markerCluster.removeLayer(origMarker);
+  }
+
   const banner = document.getElementById('pickCoordsBanner');
   const bannerText = document.getElementById('pickCoordsBannerText');
   const btnConfirm = document.getElementById('btnConfirmPick');
@@ -2737,7 +2746,13 @@ function startPlaceCoordinateCorrection(placeId) {
   }
   if (btnConfirm) btnConfirm.style.display = 'none';
   if (banner) banner.style.display = 'flex';
-  showToast(bannerText ? bannerText.textContent : 'Клікніце ў пункт на карце');
+
+  // Place draggable pick marker at current coordinates immediately
+  if (Array.isArray(place.coordinates) && place.coordinates.length === 2) {
+    handleMapPickClick({ lat: place.coordinates[0], lng: place.coordinates[1] });
+  } else {
+    showToast(bannerText ? bannerText.textContent : 'Клікніце ў пункт на карце');
+  }
 }
 
 // Handle map click during picking mode
@@ -2803,7 +2818,7 @@ function updatePickMarkerPopup() {
     </div>
   `;
 
-  tempPickMarker.bindPopup(popupHtml, { minWidth: 220, closeOnClick: false, autoClose: false });
+  tempPickMarker.bindPopup(popupHtml, { minWidth: 280, maxWidth: 360, closeOnClick: false, autoClose: false });
 }
 
 // Update the floating top banner with current coordinates
@@ -2873,7 +2888,7 @@ function confirmPickedCoordinates(customLat, customLng) {
         coordinates: [lat, lng]
       });
 
-      showToast(`${window.i18n[currentLang]?.coordsSaved || 'Каардынаты паспяхова захаваныя і прымененыя!'}: ${lat}, ${lng}`);
+      showToast(`✅ ${window.i18n[currentLang]?.coordsSaved || 'Каардынаты паспяхова захаваныя і прымененыя!'}: ${lat}, ${lng}`, 'success');
     }
 
     cleanUpPickMarker();
@@ -2899,7 +2914,7 @@ function confirmPickedCoordinates(customLat, customLng) {
       smartInput.value = `${lat}, ${lng}`;
     }
 
-    showToast(`${window.i18n[currentLang]?.coordsSelected || 'Выбраныя каардынаты:'} ${lat}, ${lng}`);
+    showToast(`✅ ${window.i18n[currentLang]?.coordsSelected || 'Выбраныя каардынаты:'} ${lat}, ${lng}`, 'success');
     cleanUpPickMarker();
     pickCoordsMode = false;
     const banner = document.getElementById('pickCoordsBanner');
@@ -2922,6 +2937,10 @@ function cancelPickedCoordinates() {
   if (map && typeof map.closePopup === 'function') map.closePopup();
 
   if (prevTarget) {
+    const origMarker = markersMap.get(prevTarget);
+    if (origMarker && !markerCluster.hasLayer(origMarker)) {
+      markerCluster.addLayer(origMarker);
+    }
     selectPlace(prevTarget);
   } else if (wasAdd) {
     openModal('addPlaceModal');
